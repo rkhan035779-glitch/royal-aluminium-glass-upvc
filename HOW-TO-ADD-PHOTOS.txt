@@ -1,0 +1,25 @@
+ROYAL ALUMINIUM, GLASS & UPVC - 18 SERVICE GALLERY FOLDERS
+
+Each folder is separate. Upload photos only into the matching folder under assets/.
+Supported: JPG, JPEG, PNG, WebP, GIF, AVIF.
+After uploading photos to GitHub, press Commit changes. The website gallery reads the folder automatically; index.html does not need another edit.
+
+Folder names:
+assets/01-aluminium-partition-cabin/  -  Aluminium Partition & Cabin
+assets/02-aluminium-modular-kitchen/  -  Aluminium Modular Kitchen
+assets/03-aluminium-balcony-cover/  -  Aluminium Balcony Cover
+assets/04-aluminium-sliding-windows/  -  Aluminium Sliding Windows
+assets/05-aluminium-doors/  -  Aluminium Doors
+assets/06-aluminium-jali-doors/  -  Aluminium Jali Doors
+assets/07-aluminium-glass-doors/  -  Aluminium Glass Doors
+assets/08-upvc-sliding-windows/  -  UPVC Sliding Windows
+assets/09-upvc-doors/  -  UPVC Doors
+assets/10-upvc-balcony-enclosure/  -  UPVC Balcony & Enclosure
+assets/11-glass-doors-windows/  -  Glass Doors & Windows
+assets/12-designer-glass/  -  Designer Glass
+assets/13-designer-led-mirrors/  -  Designer & LED Mirrors
+assets/14-shower-cabins/  -  Shower Cabins
+assets/15-glass-staircase-railing/  -  Glass Staircase Railing
+assets/16-glass-floor-balcony-railing/  -  Glass Floor & Balcony Railing
+assets/17-toughened-glass/  -  Toughened Glass
+assets/18-false-ceiling-interior/  -  False Ceiling & Interior
