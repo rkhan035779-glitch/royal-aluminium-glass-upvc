@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rkhan035779-glitch.github.io/royal-aluminium-glass-upvc/sitemap.xml
